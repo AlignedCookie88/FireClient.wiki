@@ -24,9 +24,6 @@ from hashlib import sha1
 
 print("Generating keypair")
 
-def utf8(s: bytes):
-    return str(s, 'utf-8')
-
 
 private_key = rsa.generate_private_key(
     public_exponent=65537,
