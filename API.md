@@ -52,4 +52,4 @@ Sending an identify packet allows FireClient to display your program's name inst
 Shows a toast (popup) in the game. It expects a `message` argument, where you should supply the message to be shown. It does not have any response data.
 
 ### Do Authentication (id: `do_auth`)
-Starts the FireClient Authentication process. See the Authentication page for more information. It accepts a `publicKey` argument, and responds with the `secretKey` and `username` attributes.
+Starts the FireClient Authentication process. See the Authentication page for more information. It accepts a `publicKey` argument, and responds with the `secretKey` and `username` attributes. See [Authentication](https://github.com/AlignedCookie88/FireClient/wiki/Authentication) for more info.
