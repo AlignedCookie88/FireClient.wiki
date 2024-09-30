@@ -2,6 +2,17 @@ FireClient Authentication allows programs connected through the [API](https://gi
 
 It works mostly the same as regular Minecraft Server authentication, but doesn't use a serverId, and uses a regular hexdigest on the sha1 hash.
 
+## Error handling
+
+When authenticating, it is fairly common for errors to arise. You should **always** check the `success` attribute on the response, and handle errors appropriately when needed.
+
+There could be many reasons why an error is thrown, including but not limited to:
+- The user is playing with a cracked account
+- The user's session token has expired
+- The user has disabled authentication via the config
+
+FireClient will return an error of type `com.alignedcookie88.fireclient.api.packet.DoAuthPacket$AuthDisabledException` when authentication has been disabled in the config.
+
 ## Example usage (Python)
 
 Please note that the below script requires the following libraries
