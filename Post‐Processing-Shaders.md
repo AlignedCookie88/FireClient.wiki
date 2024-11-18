@@ -30,15 +30,3 @@ The post-processing shaders used by FireClient are the same system as used by va
 There are however a few minor changes:
 - The `name` property on a pass in `<namespace>/shaders/post/<shader>.json` now supports being prefixed with `<namespace>:` to move the target from `minecraft/shaders/program/<shader>.json` to `<namespace>/shaders/program/<shader>.json`.
 - The `fragment` and `vertex` properties in `<namespace>/shaders/program/<shader>.json` now supports being prefixed with `<namespace>:` to move the target from `minecraft/shaders/program/<shader>.<vsh|fsh>` to `<namespace>/shaders/program/<shader>.<vsh|fsh>`.
-
-
-## Displaying to vanilla clients
-Vanilla clients are not compatible with FireClient's post-processing shader system. You can use the steps below to load the `minecraft:invert`, `minecraft:spider` and `minecraft:creeper` shaders on vanilla clients.
-- Spawn an entity of either `Enderman`, `Spider` or `Creeper` depending on what shader you wish to load.
-- Save the location of the player
-- Set the player to spectator mode
-- Make the player spectate the entity
-- Delete the entity
-- Teleport the player back to the saved location
-
-Please note that this method is not perfect, as it breaks as soon as the player presses F5, and can be toggled with F4, but it is the best you can do in vanilla. Support will **not** be provided for issues with this method.
